@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Товар - TechStore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">⚡ TechStore</a>
+            </div>
+            <nav>
+                <a href="index.html">Главная</a>
+                <a href="cart.html">Корзина</a>
+                <a href="favorites.html">Избранное <span id="favoritesCount">0</span></a>
+                <a href="payment.html">Оплата</a>
+                <a href="orders.html" id="ordersLink" style="display: none;">История заказов</a>
+                <a href="auth.html" id="authLink">Вход/Регистрация</a>
+                <span id="userGreeting" class="user-greeting"></span>
+                <button id="logoutBtn" class="logout-btn" style="display: none;">Выйти</button>
+            </nav>
+            <div class="cart-icon">
+                🛒 <span id="cartCount">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div id="productDetails" class="product-details"></div>
+            <div id="loadingIndicator" class="loading">Загрузка товара...</div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2024 TechStore. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

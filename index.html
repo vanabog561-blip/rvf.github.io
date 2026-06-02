@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚡ TechStore - Главная</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">⚡ TechStore</a>
+            </div>
+            <nav>
+                <a href="index.html" class="active">Главная</a>
+                <a href="cart.html">Корзина</a>
+                <a href="favorites.html">Избранное <span id="favoritesCount">0</span></a>
+                <a href="payment.html">Оплата</a>
+                <a href="orders.html" id="ordersLink" style="display: none;">История заказов</a>
+                <a href="auth.html" id="authLink">Вход/Регистрация</a>
+                <span id="userGreeting" class="user-greeting"></span>
+                <button id="logoutBtn" class="logout-btn" style="display: none;">Выйти</button>
+            </nav>
+            <div class="cart-icon">
+                🛒 <span id="cartCount">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="catalog-header">
+                <h1>Каталог товаров</h1>
+                <div class="filters">
+                    <select id="categoryFilter">
+                        <option value="all">Все категории</option>
+                        <option value="electronics">Электроника</option>
+                        <option value="jewelery">Украшения</option>
+                        <option value="men's clothing">Мужская одежда</option>
+                        <option value="women's clothing">Женская одежда</option>
+                    </select>
+                    <select id="sortSelect">
+                        <option value="default">Сортировка</option>
+                        <option value="price-asc">Цена: по возрастанию</option>
+                        <option value="price-desc">Цена: по убыванию</option>
+                        <option value="title-asc">Название: А-Я</option>
+                        <option value="title-desc">Название: Я-А</option>
+                    </select>
+                    <input type="text" id="searchInput" placeholder="🔍 Поиск товаров...">
+                </div>
+            </div>
+            <div id="productsGrid" class="products-grid"></div>
+            <div id="loadingIndicator" class="loading">Загрузка товаров...</div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2024 TechStore. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
